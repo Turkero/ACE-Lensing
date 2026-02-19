@@ -133,10 +133,9 @@ ace_lensing/data/
 
 ### Citing
 
-If you use this package in research:
+If you use **ACE-Lensing**, please cite the associated publication:
 
-<!-- Türker, Ö. T., et al. (2025).
-Accurate Cosmological Emulator for the Probability Distribution Function of Gravitational Lensing of Point Sources. -->
+DOI: https://doi.org/10.1051/0004-6361/202558463
 
 ---
 
